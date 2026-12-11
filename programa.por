@@ -20,5 +20,10 @@ programa {
 			limpa()
 
 			escolha (opcao)
+			{
+				caso 1:
+					// Chamar função ou inserir lógica de cadastro de aluno
+					escreva("--- CADASTRAR ALUNO ---\n")
+					pare
   }
 }
