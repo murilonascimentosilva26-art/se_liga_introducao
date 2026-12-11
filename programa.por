@@ -25,5 +25,14 @@ programa {
 					// Chamar função ou inserir lógica de cadastro de aluno
 					escreva("--- CADASTRAR ALUNO ---\n")
 					pare
+
+
+
+          caso 2:
+					// Chamar função ou código para cadastrar plano
+					escreva("\nOpção 2 selecionada: Cadastrar Plano\n")
+					pare
+      }
+    }
   }
 }
